@@ -1009,6 +1009,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0310-minimum-height-trees](https://github.com/harshchavan009/Leetcode-Solutions/tree/main/0310-minimum-height-trees/) | Medium |
 | [0399-evaluate-division](https://github.com/harshchavan009/Leetcode-Solutions/tree/main/0399-evaluate-division/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/harshchavan009/Leetcode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/harshchavan009/Leetcode-Solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/harshchavan009/Leetcode-Solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/harshchavan009/Leetcode-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/harshchavan009/Leetcode-Solutions/tree/main/3310-remove-methods-from-project/) | Medium |
